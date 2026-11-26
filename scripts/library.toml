@@ -298,6 +298,13 @@ label_ru = "Часть 2 (март–август)"
 from_chapter = "00_2"
 offset = 0
 
+[books.MineyaObshchayaNovomuchenikam2012]
+category = "menaion"
+title_en = "General Menaion for the New Martyrs"
+[[books.MineyaObshchayaNovomuchenikam2012.pdf]]
+file = "obsh_minea_nmc.pdf"
+offset = 0
+
 [books.Sluzhebnik1906]
 category = "priest"
 title_en = "Sluzhebnik (Priest's Service Book)"

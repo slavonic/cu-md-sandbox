@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<bookdata>
+	<head>
+		<meta name="uuid" content="e111bd28-b905-46f9-a0b9-10eb82b8f65f"/>
+		<meta name="lang" content="cu"/>
+		<meta name="title" content="Минея общая новомученикам и исповедникам Российским"/>
+		<meta name="latin" content="MineyaObshchayaNovomuchenikam"/>
+		<meta name="publisher" content="Издательство Московской патриархии"/>
+		<meta name="year" content="2012"/>
+		<meta name="note" content="Тексты приводятся по изданию: Мине́ѧ ѻ҆́бщаѧ новомч҃нкѡмъ и҆ и҆сповѣ́дникѡмъ рѡссі̑йскимъ. Москва, 2012. Распознанный текст без вычитки."/>
+	</head>
+	<manifest>
+		<chapter file="00titul" name="Титул"/>
+		<chapter file="01sobor" name="Служба Собору новомучеников и исповедников Российских"/>
+		<chapter file="02sschmch" name="Служба общая священномученику Российскому XX века единому"/>
+		<chapter file="03sschispov" name="Служба общая священноисповеднику Российскому XX века единому"/>
+		<chapter file="04prmch" name="Служба общая преподобномученику Российскому XX века единому"/>
+		<chapter file="05prispov" name="Служба общая преподобноисповеднику Российскому XX века единому"/>
+		<chapter file="06mch" name="Служба общая мученику Российскому XX века единому"/>
+		<chapter file="07ispov" name="Служба общая исповеднику Российскому XX века единому"/>
+		<chapter file="08prmchc" name="Служба общая преподобномученице Российской XX века единой"/>
+		<chapter file="09prispovc" name="Служба общая преподобноисповеднице Российской XX века единой"/>
+		<chapter file="10mchc" name="Служба общая мученице Российской XX века единой"/>
+		<chapter file="11ispovc" name="Служба общая исповеднице Российской XX века единой"/>
+		<chapter file="12tikhon" name="Служба святителю Тихону, патриарху Всероссийскому"/>
+		<chapter file="13tsar" name="Служба святым Царственным страстотерпцам"/>
+		<chapter file="14akafnmc" name="Акафист новомученикам и исповедникам Российским"/>
+		<chapter file="15akaftsar" name="Акафист святым Царственным страстотерпцам"/>
+		<chapter file="16paremii" name="Паремии"/>
+		<chapter file="17apostol" name="Апостолы и Евангелия"/>
+		<chapter file="18bogorvoskr" name="Богородичны воскресные восьми гласов, на «Господи, воззвах»"/>
+		<chapter file="19bogor" name="Богородичны восьми гласов"/>
+		<chapter file="20otpvoskr" name="Отпустительные воскресные, восьми гласов, с Богородичными, ипакои их и кондаки"/>
+		<chapter file="21otpbogor" name="Богородичны отпустительные, поемые в течение всего года"/>
+		<chapter file="22oglavl" name="Оглавление"/>
+	</manifest>
+</bookdata>
