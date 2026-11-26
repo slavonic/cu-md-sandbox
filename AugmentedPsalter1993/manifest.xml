@@ -7,12 +7,50 @@
 		<meta name="latin" content="AugmentedPsalter2"/>
 		<meta name="publisher" content="Издание Донского монастыря"/>
 		<meta name="year" content="1993"/>
-		<meta name="note" content="Тексты приводятся по изданию: Псалтирь слѣдованная, II часть, Донской монастырь, Москва, ҂ацч҃г. Набор: Ponomar Technologies, Inc."/>
+		<meta name="note" content="Тексты приводятся по изданию: Псалтирь слѣдованная, II часть, Донской монастырь, Москва, ҂ацч҃г. Распознанный текст без вычитки."/>
 	</head>
 	<manifest>
+		<chapter file="00nachalo" name="Начало Часослова"/>
+		<chapter file="01polunosch" name="Полунощница вседневная"/>
+		<chapter file="02polunoschsubb" name="Полунощница субботняя"/>
+		<chapter file="03polunoschvoskr" name="Полунощница воскресная"/>
+		<chapter file="04utren" name="Последование утрени"/>
+		<chapter file="05pesni" name="Песни Священного Писания"/>
+		<chapter file="06psalmi" name="Псалмы избранные"/>
+		<chapter file="07chas1" name="Час первый"/>
 		<chapter file="08chas1inter" name="Междочасие Первого часа"/>
+		<chapter file="09chas3" name="Час третий"/>
 		<chapter file="10chas3inter" name="Междочасие Третьего часа"/>
+		<chapter file="11chas6" name="Час шестой"/>
 		<chapter file="12chas6inter" name="Междочасие Шестого часа"/>
+		<chapter file="13izobrazit" name="Последование изобразительных"/>
+		<chapter file="14panag" name="Чин о панагии"/>
+		<chapter file="15chas9" name="Час девятый"/>
 		<chapter file="16chas9inter" name="Междочасие Девятого часа"/>
+		<chapter file="17vechern" name="Последование вечерни"/>
+		<chapter file="18vpovech" name="Великое повечерие"/>
+		<chapter file="19mpovech" name="Малое повечерие"/>
+		<chapter file="20otpvoskr" name="Отпустительные воскресные, восьми гласов, с Богородичными и ипакои их"/>
+		<chapter file="21tropnepor" name="Тропари воскресные, поемые по Непорочнах"/>
+		<chapter file="22otpsedm" name="Отпустительные тропари седмичные"/>
+		<chapter file="23otpbogor" name="Богородичны отпустительные, поемые в течение всего года"/>
+		<chapter file="24triod" name="Отпустительные тропари и кондаки Триоди и Пятидесятницы, от Недели мытаря и фарисея до Всех святых"/>
+		<chapter file="25obshchie" name="Тропари и кондаки общие святым"/>
+		<chapter file="26sedmich" name="Како глаголати в седмичные дни"/>
+		<chapter file="27znaki" name="О знаках праздников"/>
+		<chapter file="28sentyabr" name="Месяцеслов: сентябрь"/>
+		<chapter file="29oktyabr" name="Месяцеслов: октябрь"/>
+		<chapter file="30noyabr" name="Месяцеслов: ноябрь"/>
+		<chapter file="31dekabr" name="Месяцеслов: декабрь"/>
+		<chapter file="32yanvar" name="Месяцеслов: январь"/>
+		<chapter file="33fevral" name="Месяцеслов: февраль"/>
+		<chapter file="34mart" name="Месяцеслов: март"/>
+		<chapter file="35aprel" name="Месяцеслов: апрель"/>
+		<chapter file="36may" name="Месяцеслов: май"/>
+		<chapter file="37iyun" name="Месяцеслов: июнь"/>
+		<chapter file="38iyul" name="Месяцеслов: июль"/>
+		<chapter file="39avgust" name="Месяцеслов: август"/>
+		<chapter file="40raznye" name="Тропари на разные случаи"/>
+		<chapter file="41paskhaliya" name="Пасхалия на 1978–2023 годы"/>
 	</manifest>
 </bookdata>
