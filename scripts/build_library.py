@@ -88,6 +88,11 @@ class Chapter:
     first_label: str = ""
     last_label: str = ""
     volume: Optional[int] = None
+    lang: str = "cu"     # "ru" for chapters printed in civil type
+
+    @property
+    def civil(self):
+        return self.lang != "cu"
 
     @property
     def href(self):
@@ -143,7 +148,7 @@ def read_manifest(path: Path):
     for c in root.iter("chapter"):
         f = re.sub(r"\.(xml|md)$", "", (c.get("file") or "").strip())
         if f:
-            chapters.append((f, (c.get("name") or f).strip()))
+            chapters.append((f, (c.get("name") or f).strip(), (c.get("lang") or "").strip()))
     return meta, chapters
 
 
@@ -176,8 +181,9 @@ def discover_books(repo: Path, config: dict, only: List[str]) -> List[Book]:
             category=cfg.get("category", "other"),
             order=order.get(bid, 10_000),
         )
-        for i, (f, name) in enumerate(chapters):
-            b.chapters.append(Chapter(index=i, file=f, name=clean(name)))
+        book_lang = clean(meta.get("lang", "")) or "cu"
+        for i, (f, name, lang) in enumerate(chapters):
+            b.chapters.append(Chapter(index=i, file=f, name=clean(name), lang=lang or book_lang))
         for i, v in enumerate(cfg.get("pdf", [])):
             b.volumes.append(Volume(index=i, file=v["file"], offset=int(v.get("offset", 0)),
                                     from_chapter=v.get("from_chapter"),

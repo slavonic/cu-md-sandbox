@@ -103,6 +103,12 @@ button that leads back to the matching section.
 Add the folder with `manifest.xml`, `chapters/*.md` and `cover.png` as before. It appears
 under “Other books” until you give it an entry in `library.toml` (English title, section).
 
+Chapters printed in Russian civil type rather than Church Slavonic get `lang="ru"` on their
+`<chapter>` tag, e.g. `<chapter file="28sentyabr" name="…" lang="ru"/>`. They are then set in a
+civil serif (`--civil-face` in `static/maktabah.css`: PT Serif, Noto Serif, Times New Roman…),
+and the reader's Slavonic typeface setting doesn't apply to them. Without the attribute a
+chapter takes the book's `<meta name="lang">`, normally `cu`.
+
 ## Old links
 
 The old site used `<latin><year>` folders (`MineyaFebvral1996`, `MineyaIyul1996`,

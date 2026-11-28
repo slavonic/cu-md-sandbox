@@ -37,20 +37,20 @@
 		<chapter file="24triod" name="Отпустительные тропари и кондаки Триоди и Пятидесятницы, от Недели мытаря и фарисея до Всех святых"/>
 		<chapter file="25obshchie" name="Тропари и кондаки общие святым"/>
 		<chapter file="26sedmich" name="Како глаголати в седмичные дни"/>
-		<chapter file="27znaki" name="О знаках праздников"/>
-		<chapter file="28sentyabr" name="Месяцеслов: сентябрь"/>
-		<chapter file="29oktyabr" name="Месяцеслов: октябрь"/>
-		<chapter file="30noyabr" name="Месяцеслов: ноябрь"/>
-		<chapter file="31dekabr" name="Месяцеслов: декабрь"/>
-		<chapter file="32yanvar" name="Месяцеслов: январь"/>
-		<chapter file="33fevral" name="Месяцеслов: февраль"/>
-		<chapter file="34mart" name="Месяцеслов: март"/>
-		<chapter file="35aprel" name="Месяцеслов: апрель"/>
-		<chapter file="36may" name="Месяцеслов: май"/>
-		<chapter file="37iyun" name="Месяцеслов: июнь"/>
-		<chapter file="38iyul" name="Месяцеслов: июль"/>
-		<chapter file="39avgust" name="Месяцеслов: август"/>
-		<chapter file="40raznye" name="Тропари на разные случаи"/>
-		<chapter file="41paskhaliya" name="Пасхалия на 1978–2023 годы"/>
+		<chapter file="27znaki" name="О знаках праздников" lang="ru"/>
+		<chapter file="28sentyabr" name="Месяцеслов: сентябрь" lang="ru"/>
+		<chapter file="29oktyabr" name="Месяцеслов: октябрь" lang="ru"/>
+		<chapter file="30noyabr" name="Месяцеслов: ноябрь" lang="ru"/>
+		<chapter file="31dekabr" name="Месяцеслов: декабрь" lang="ru"/>
+		<chapter file="32yanvar" name="Месяцеслов: январь" lang="ru"/>
+		<chapter file="33fevral" name="Месяцеслов: февраль" lang="ru"/>
+		<chapter file="34mart" name="Месяцеслов: март" lang="ru"/>
+		<chapter file="35aprel" name="Месяцеслов: апрель" lang="ru"/>
+		<chapter file="36may" name="Месяцеслов: май" lang="ru"/>
+		<chapter file="37iyun" name="Месяцеслов: июнь" lang="ru"/>
+		<chapter file="38iyul" name="Месяцеслов: июль" lang="ru"/>
+		<chapter file="39avgust" name="Месяцеслов: август" lang="ru"/>
+		<chapter file="40raznye" name="Тропари на разные случаи" lang="ru"/>
+		<chapter file="41paskhaliya" name="Пасхалия на 1978–2023 годы" lang="ru"/>
 	</manifest>
 </bookdata>

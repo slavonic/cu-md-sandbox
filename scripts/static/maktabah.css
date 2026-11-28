@@ -18,6 +18,7 @@
   --focus: #2e6be6;
   --ui: Arial, Verdana, Helvetica, sans-serif;
   --cu-face: "Triodion";
+  --civil-face: "PT Serif", "Noto Serif", "Times New Roman", Georgia, serif;
   --cu-size: 22px;
   --cu-lead: 1.55;
   --measure: 34em;
@@ -79,6 +80,8 @@ html[data-ui="ru"] .only-en, html[data-ui="en"] .only-ru { display: none !import
 
 /* Church Slavonic text */
 .cu, [lang="cu"] { font-family: var(--cu-face), "Ponomar", "Ponomar Unicode", "Triodion Unicode", serif; font-feature-settings: normal; }
+/* Russian in civil type (chapters with lang="ru" in manifest.xml): the Slavonic typeface setting does not apply */
+.civil, .text[lang="ru"] { font-family: var(--civil-face); font-feature-settings: normal; }
 .red { color: var(--kinovar); }
 .wide { letter-spacing: .1em; }
 .bukvitsa {

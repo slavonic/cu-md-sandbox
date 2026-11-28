@@ -72,7 +72,7 @@
         <a href="{{ ch.href }}"{% if ch.file == chapter.file %} aria-current="page"{% endif %}>{{ ch.name }}</a>
         {% if ch.file == chapter.file and chapter.headings %}
         <ol class="nav-headings">
-          {% for h in chapter.headings %}<li><a href="#{{ h.id }}" lang="cu">{{ h.text }}</a></li>{% endfor %}
+          {% for h in chapter.headings %}<li><a href="#{{ h.id }}" lang="{{ chapter.lang }}">{{ h.text }}</a></li>{% endfor %}
         </ol>
         {% endif %}
       </li>
@@ -87,12 +87,12 @@
 
 <div class="reader">
   <main id="main" class="page">
-    <article class="text" lang="cu" data-book="{{ book.id }}" data-chapter="{{ chapter.file }}">
+    <article class="text" lang="{{ chapter.lang }}" data-book="{{ book.id }}" data-chapter="{{ chapter.file }}">
       <header class="chapter-head">
         <p class="chapter-book" lang="ru">{{ book.title_ru }}</p>
         <h1 class="chapter-title" lang="ru">{{ chapter.name }}</h1>
       </header>
-      <div class="cu body">
+      <div class="{{ 'civil' if chapter.civil else 'cu' }} body">
 {{ chapter.html|safe }}
       </div>
     </article>
