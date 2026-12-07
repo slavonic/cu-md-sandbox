@@ -305,6 +305,21 @@ title_en = "General Menaion for the New Martyrs"
 file = "obsh_minea_nmc.pdf"
 offset = 0
 
+[books.PecherskayaMineya2007]
+category = "menaion"
+title_en = "Menaion of the Kiev Caves Lavra"
+[[books.PecherskayaMineya2007.pdf]]
+file = "kpl_minea_1.pdf"
+label_en = "Volume 1 (September–February)"
+label_ru = "Том 1 (сентябрь–февраль)"
+offset = 0  # the <<…: N>> tags give the PDF page itself
+[[books.PecherskayaMineya2007.pdf]]
+file = "kpl_minea_2.pdf"
+label_en = "Volume 2 (March–August)"
+label_ru = "Том 2 (март–август)"
+from_chapter = "2_00"
+offset = 0
+
 [books.Sluzhebnik1906]
 category = "priest"
 title_en = "Sluzhebnik (Priest's Service Book)"
