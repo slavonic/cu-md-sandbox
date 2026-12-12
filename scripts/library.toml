@@ -75,6 +75,11 @@ id = "sergian"
 en = "Liturgical books edited by the Commission of 1907-1917"
 ru = "Богослужебные книги, исправленные комиссией 1907-1917 гг."
 
+[[categories]]
+id = "rptsz"
+en = "Services authored in the ROCOR"
+ru = "Службы, составленные в РПЦЗ"
+
 # ── Books ────────────────────────────────────────────────────────────────────
 # Within a category, books appear in the order listed here.
 # title_ru defaults to the manifest title; edition_ru to "publisher, year".
@@ -352,3 +357,12 @@ source = "https://minei.ru/djvu/tipikon.djvu"
 [books.Dobrotolyubie2000]
 category = "ascetic"
 title_en = "Philokalia (Dobrotolyubie)"
+
+[books.German]
+category = "rptsz"
+title_en = "Service for St Germanus of Alaska"
+edition_en = "Jordanville, NY, 1982"
+edition_ru = "Джорданвилль, Н.Й., 1982"
+[[books.German.pdf]]
+file = "german-alyaskinsky.pdf"
+offset = 3

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<bookdata>
+	<head>
+		<meta name="uuid" content="b26665dd-af3c-5548-a44d-07c25f7fca90"/>
+		<meta name="lang" content="cu"/>
+		<meta name="title" content="Служба прп. Герману Аляскинскому (РПЦЗ, 1982)"/>
+		<meta name="latin" content="SluzhbaPrpGermanuAlyaskinskomuRptsz1982"/>
+		<meta name="publisher" content="Свѧ́то_Тро́ицкїй Монасты́рь, Тѵпогра́фїѧ Пр. І҆ѡва Поча́евскагѡ, въ Джорданви́ллѣ N.Y."/>
+		<meta name="year" content="1982"/>
+		<meta name="note" content="Экспорт из Typolith в формат cu-md-sandbox. Издание: Служба прп. Герману Аляскинскому (РПЦЗ, 1982)."/>
+	</head>
+	<manifest>
+		<chapter file="01sluzhba" name="12 декабря. Служба преподобному Герману, Аляскинскому чудотворцу"/>
+	</manifest>
+</bookdata>
