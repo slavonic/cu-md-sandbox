@@ -1,9 +1,9 @@
 # Catalog of the Ponomar Library of Liturgical Texts.
 #
 # Everything that is NOT in the books' own manifest.xml lives here: the English
-# titles, the grouping on the front page, and the PDF scans.  Only the books
-# listed here are published: a book folder without a [books.X] entry is left out
-# of the site.
+# titles, the grouping on the front page, and the PDF scans.  A book folder that
+# is not listed here is still built — it appears under "Other books" with the
+# data from its manifest — so adding a book to the repository never breaks the site.
 #
 # ── PDF scans ────────────────────────────────────────────────────────────────
 # Each [[books.X.pdf]] entry is one PDF volume, served from the site's pdf/ folder
@@ -363,6 +363,6 @@ category = "rptsz"
 title_en = "Service for St Germanus of Alaska"
 edition_en = "Jordanville, NY, 1982"
 edition_ru = "Джорданвилль, Н.Й., 1982"
-[[books.SluzhbaPrpGermanuAlyaskinskomuRptsz1982.pdf]]
+[[books.SluzhbaPrpGermanuAlyaskinskomuRptsz1982at.pdf]]
 file = "german-alyaskinsky.pdf"
-offset = 3
+offset = 0
