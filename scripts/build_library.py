@@ -162,10 +162,10 @@ def discover_books(repo: Path, config: dict, only: List[str]) -> List[Book]:
     books = []
     for manifest in sorted(repo.glob("*/manifest.xml")):
         bid = manifest.parent.name
-        if only and bid not in only:
-            continue
+        if bid not in book_cfg or (only and bid not in only):
+            continue   # only books listed in library.toml are published
         meta, chapters = read_manifest(manifest)
-        cfg = book_cfg.get(bid, {})
+        cfg = book_cfg[bid]
         publisher, year = clean(meta.get("publisher", "")), clean(meta.get("year", ""))
         edition = ", ".join(x for x in (publisher if publisher.lower() != "unknown" else "", year) if x)
         b = Book(
@@ -524,7 +524,7 @@ class SiteBuilder:
         books = [b for b in all_books if not only or b.id in only]
         if only and len(books) != len(set(only)):
             missing = set(only) - {b.id for b in books}
-            sys.exit(f"Unknown book folder(s): {', '.join(sorted(missing))}")
+            sys.exit(f"No such book folder, or not listed in library.toml: {', '.join(sorted(missing))}")
         self.out.mkdir(parents=True, exist_ok=True)
         self.copy_assets()
         self.install_pdfjs()

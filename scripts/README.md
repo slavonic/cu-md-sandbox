@@ -100,8 +100,8 @@ button that leads back to the matching section.
 
 ## Adding a book
 
-Add the folder with `manifest.xml`, `chapters/*.md` and `cover.png` as before. It appears
-under “Other books” until you give it an entry in `library.toml` (English title, section).
+Add the folder with `manifest.xml`, `chapters/*.md` and `cover.png` as before, and give it an
+entry in `library.toml` (English title, section). Books without an entry are not published.
 
 Chapters printed in Russian civil type rather than Church Slavonic get `lang="ru"` on their
 `<chapter>` tag, e.g. `<chapter file="28sentyabr" name="…" lang="ru"/>`. They are then set in a
