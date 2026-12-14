@@ -24,9 +24,9 @@ jobs:
     env:
       DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -44,7 +44,7 @@ jobs:
           --base-url "${{ vars.SITE_URL || 'https://www.ponomar.net/maktabah/' }}"
 
       - name: Keep the built site as a downloadable artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: maktabah-site
           path: _site
@@ -57,6 +57,10 @@ jobs:
           DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
         run: |
+          # secrets pasted into the web form often end in a line break
+          DEPLOY_HOST="${DEPLOY_HOST//[$'\r\n']/}"
+          DEPLOY_USER="${DEPLOY_USER//[$'\r\n']/}"
+          DEPLOY_PATH="${DEPLOY_PATH//[$'\r\n']/}"
           mkdir -p ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
