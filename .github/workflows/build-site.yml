@@ -64,5 +64,16 @@ jobs:
           mkdir -p ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts
+          # ssh-keyscan fails without a message if the server is slow to answer
+          keys=""
+          for try in 1 2 3; do
+            keys=$(ssh-keyscan -T 20 -H "$DEPLOY_HOST") && break
+            echo "ssh-keyscan: no answer (attempt $try of 3)"
+            sleep 30
+          done
+          if [ -z "$keys" ]; then
+            echo "::error::The server did not answer on the SSH port"
+            exit 1
+          fi
+          printf '%s\n' "$keys" >> ~/.ssh/known_hosts
           rsync -az --delete --exclude 'pdf/' _site/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/"
