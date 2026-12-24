@@ -276,27 +276,30 @@ def refine_mask(lbl, mask):
     medh = np.zeros(m2)
     for r in np.unique(row_of[letter]):
         medh[r] = np.median(st[letter & (row_of == r), 3])
-    textlike = ((lt_ink / np.maximum(all_ink, 1) > 0.7) & (ls[:, 3] > 0.6 * L) & (ls[:, 3] < 3 * L)
-                & (nlet >= 3) & (medh > 0.65 * L) & (medh < 1.6 * L))
+    # lettered: mostly letters of normal size; textlike: also one line high
+    lettered = ((lt_ink / np.maximum(all_ink, 1) > 0.7) & (nlet >= 3)
+                & (medh > 0.65 * L) & (medh < 1.6 * L))
+    textlike = lettered & (ls[:, 3] > 0.6 * L) & (ls[:, 3] < 3 * L)
     if DEBUG > 2:
         for r in np.flatnonzero(ls[:, 2] > 4 * L)[1:]:
             print(f"     row y={ls[r,1]} x={ls[r,0]} w={ls[r,2]} h={ls[r,3]} nlet={nlet[r]} "
                   f"medh={medh[r]/L:.2f}L frac={lt_ink[r]/max(all_ink[r],1):.2f} {'T' if textlike[r] else '-'}")
-    textlike[0] = False
+    textlike[0] = lettered[0] = False
     widths = np.where(textlike, ls[:, 2], 0)
     if widths.max() == 0:
         return ink, None
     long_ = np.flatnonzero(widths > 0.5 * widths.max())
     if len(long_) < 3:
         return ink, None                             # title pages etc.: leave alone
-    # horizontal extent from the full lines; vertical extent from every text
-    # line with a few letters (short last lines of paragraphs included)
+    # horizontal extent from the full lines; vertical extent from every row
+    # of letters (short last lines, and rows merged by a drop cap or accents),
+    # but not catchwords, which stick out to the right
     bx0 = ls[long_, 0].min()
     bx1 = (ls[long_, 0] + ls[long_, 2]).max()
-    rows = np.flatnonzero(textlike & (ls[:, 2] > 4 * L))
+    pad = 0.5 * L
+    rows = np.flatnonzero((textlike | lettered & (ls[:, 0] + ls[:, 2] < bx1 + pad)) & (ls[:, 2] > 4 * L))
     by0 = ls[rows, 1].min()
     by1 = (ls[rows, 1] + ls[rows, 3]).max()
-    pad = 0.5 * L
     if DEBUG > 1:
         print(f"    L={L:.0f} block x {bx0:.0f}-{bx1:.0f} y {by0}-{by1}, {len(long_)} lines")
     cx = st[:, 0] + st[:, 2] / 2
