@@ -17,6 +17,12 @@
 #                 page links go to this volume; earlier chapters use the earlier volume.
 #   source        where prepare_pdf.py downloads the original scan from (DJVU or PDF).
 #
+# ── Scan-only books ──────────────────────────────────────────────────────────
+# A book whose text is not in the repository yet can still be listed for its scan.
+# With no folder there is no manifest.xml, so the entry itself must give
+# title_ru (and may give title_en, edition_ru, edition_en, year) plus a pdf volume.
+# Once the text is added in a folder of the same name, the manifest takes over.
+#
 # The offsets below are 0 until someone checks them against the actual scans:
 # open any chapter, click a page number and see whether the scan agrees.
 
@@ -165,6 +171,16 @@ category = "sergian"
 title_en = "Lenten Triodion (1915)"
 [[books.PostnayaTriod1915.pdf]]
 file = "PostnayaTriod1915.pdf"
+offset = 0
+
+[books.Pentecostarion1915]
+category = "sergian"
+title_ru = "Цветная Триодь"
+title_en = "Pentecostarion (1915)"
+edition_ru = "Синодальная типография, 1915"
+year = 1915
+[[books.Pentecostarion1915.pdf]]
+file = "Pentecostarion1915.pdf"
 offset = 0
 
 [books.TsvetnayaTriod1992]

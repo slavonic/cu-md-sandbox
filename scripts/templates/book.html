@@ -33,6 +33,7 @@
     </div>
   </div>
 
+  {% if book.chapters %}
   <section class="toc" aria-labelledby="h-toc">
     <h2 id="h-toc">{{ t('contents') }}</h2>
     <ol class="toc-list{% if book.chapters|length > 12 %} toc-cols{% endif %}">
@@ -41,9 +42,12 @@
       {% endfor %}
     </ol>
   </section>
+  {% else %}
+  <p class="muted">{{ t('no_text') }}</p>
+  {% endif %}
 </main>
 
 <footer class="colophon">
-  <p><a href="{{ site.report_issue }}">{{ t('report_error') }}</a> <a href="{{ site.repository }}/tree/master/{{ book.id }}">{{ t('source_on_github') }}</a></p>
+  <p><a href="{{ site.report_issue }}">{{ t('report_error') }}</a>{% if book.chapters %} <a href="{{ site.repository }}/tree/master/{{ book.id }}">{{ t('source_on_github') }}</a>{% endif %}</p>
 </footer>
 {% endblock %}

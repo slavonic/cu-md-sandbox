@@ -190,6 +190,34 @@ def discover_books(repo: Path, config: dict, only: List[str]) -> List[Book]:
                                     label_en=v.get("label_en", ""), label_ru=v.get("label_ru", ""),
                                     source=v.get("source", "")))
         books.append(b)
+    # Scan-only books: listed in library.toml, but no text in the repository yet.
+    found = {b.id for b in books}
+    for bid, cfg in book_cfg.items():
+        if bid in found or (only and bid not in only) or (repo / bid / "manifest.xml").exists():
+            continue
+        if not cfg.get("title_ru") or not cfg.get("pdf"):
+            log.warning("%s: no book folder; a scan-only entry needs title_ru and a pdf volume", bid)
+            continue
+        year = str(cfg.get("year", ""))
+        b = Book(
+            id=bid,
+            path=repo / bid,
+            title_ru=cfg["title_ru"],
+            title_en=cfg.get("title_en") or cfg["title_ru"],
+            edition_ru=cfg.get("edition_ru", year),
+            edition_en=cfg.get("edition_en") or cfg.get("edition_ru", year),
+            year=year,
+            note="",
+            latin="",
+            category=cfg.get("category", "other"),
+            order=order.get(bid, 10_000),
+        )
+        for i, v in enumerate(cfg["pdf"]):
+            b.volumes.append(Volume(index=i, file=v["file"], offset=int(v.get("offset", 0)),
+                                    from_chapter=v.get("from_chapter"),
+                                    label_en=v.get("label_en", ""), label_ru=v.get("label_ru", ""),
+                                    source=v.get("source", "")))
+        books.append(b)
     books.sort(key=lambda b: (b.order, b.id))
     return books
 

@@ -41,6 +41,7 @@ STRINGS = {
     "volume": ("Volume", "Том"),
     "library": ("Library", "Библиотека"),
     "no_scan": ("No page scans for this book yet.", "Сканов этого издания пока нет."),
+    "no_text": ("There is no text version of this book yet, only the page scans.", "Текстовой версии этой книги пока нет, есть только скан издания."),
     # reader
     "open_contents": ("Contents and library", "Содержание и библиотека"),
     "close": ("Close", "Закрыть"),
