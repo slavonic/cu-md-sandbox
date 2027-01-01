@@ -168,9 +168,18 @@ source = "https://web.archive.org/web/20200910233530if_/http://minei.ru/worship/
 
 [books.PostnayaTriod1915]
 category = "sergian"
+title_ru = "Постная Триодь (1915)"
 title_en = "Lenten Triodion (1915)"
 [[books.PostnayaTriod1915.pdf]]
 file = "PostnayaTriod1915.pdf"
+offset = 0
+
+[books.PostnayaTriod1912]
+category = "sergian"
+title_ru = "Постная Триодь (1912)"
+title_en = "Lenten Triodion (1912)"
+[[books.PostnayaTriod1912.pdf]]
+file = "PostnayaTriod1912.pdf"
 offset = 0
 
 [books.Pentecostarion1915]
